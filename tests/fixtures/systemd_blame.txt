@@ -1,0 +1,5 @@
+5.200s NetworkManager-wait-online.service
+2.100s bluetooth.service
+850ms cups.service
+120ms dbus.service
+

@@ -1,0 +1,5 @@
+graphical.target @7.500s
+└─multi-user.target @7.500s
+  └─NetworkManager-wait-online.service @2.000s +5.200s
+    └─NetworkManager.service @1.500s +400ms
+
